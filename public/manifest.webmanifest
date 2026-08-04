@@ -1,0 +1,9 @@
+{
+  "name": "PDF Toolkit",
+  "short_name": "PDF Toolkit",
+  "description": "Local-first PDF utility toolkit for merge, split, compress, convert and protect workflows.",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#081120",
+  "background_color": "#081120"
+}
